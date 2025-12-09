@@ -1,0 +1,546 @@
+/* ===== VARIABLES CSS ===== */
+:root {
+    /* Colores principales */
+    --primary-color: #af4ca2;      /* Verde principal */
+    --secondary-color: #c34a6e;    /* Verde secundario */
+    --accent-color: #a8ff07;       /* Amarillo acento */
+    --light-color: #F9F9F9;        /* Fondo claro */
+    --dark-color: #333333;         /* Texto oscuro */
+    
+    /* Espaciados */
+    --section-padding: 100px 0;
+    --card-padding: 30px;
+}
+
+/* ===== ESTILOS GENERALES ===== */
+body {
+    font-family: 'Open Sans', sans-serif;
+    color: var(--dark-color);
+    background-color: var(--light-color);
+    line-height: 1.6;
+}
+
+/* Tipografía para títulos */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+/* ===== SECCIÓN HERO ===== */
+.hero-section {
+    /* Fondo con gradiente sobre imagen */
+    background: linear-gradient(rgba(76, 175, 80, 0.7), rgba(76, 175, 80, 0.7)), 
+                url('https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 150px 0 100px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.hero-section p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+/* ===== BOTONES PERSONALIZADOS ===== */
+.btn-primary-custom {
+    background-color: var(--accent-color);
+    border: none;
+    color: var(--dark-color);
+    padding: 12px 30px;
+    font-weight: 600;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.btn-primary-custom:hover {
+    background-color: #ffb300;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.btn-secondary-custom {
+    background-color: transparent;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    padding: 10px 25px;
+    font-weight: 600;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.btn-secondary-custom:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.btn-tertiary-custom {
+    background-color: var(--secondary-color);
+    border: none;
+    color: white;
+    padding: 10px 25px;
+    font-weight: 600;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.btn-tertiary-custom:hover {
+    background-color: #7cb342;
+    color: white;
+}
+
+/* ===== ESTILOS DE SECCIONES ===== */
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+/* Línea decorativa bajo los títulos de sección */
+.section-title:after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 3px;
+    background-color: var(--primary-color);
+    margin: 15px auto 0;
+}
+
+/* Padding para secciones principales */
+.accommodation-section {
+    padding: var(--section-padding);
+    background-color: white;
+    position: relative;
+}
+
+.services-section {
+    padding: var(--section-padding);
+    background-color: #f8f9fa;
+    position: relative;
+}
+
+.testimonials-section {
+    padding: var(--section-padding);
+    background-color: white;
+}
+
+.gallery-section {
+    padding: var(--section-padding);
+    background-color: #f8f9fa;
+}
+
+.video-section {
+    padding: var(--section-padding);
+    background-color: white;
+}
+
+.payment-section {
+    padding: var(--section-padding);
+    background-color: #f8f9fa;
+}
+
+/* ===== CARRUSEL GALERÍA ===== */
+.gallery-carousel {
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.gallery-carousel .carousel-item {
+    position: relative;
+    margin: 0 10px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.gallery-carousel .carousel-item img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.carousel-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0,0,0,0.7));
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.carousel-caption h5 {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+/* Estilos para los puntos del carrusel */
+.slick-dots {
+    bottom: -50px;
+}
+
+.slick-dots li button:before {
+    font-size: 12px;
+    color: var(--primary-color);
+}
+
+.slick-dots li.slick-active button:before {
+    color: var(--primary-color);
+}
+
+/* ===== SECCIÓN VIDEO ===== */
+.video-container {
+    position: relative;
+    width: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.video-container iframe,
+.video-container video {
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+}
+
+/* ===== SECCIÓN MÉTODOS DE PAGO ===== */
+.payment-animation {
+    font-size: 4rem;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Estilos para el modal de métodos de pago */
+.payment-methods {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.payment-method {
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+    transition: all 0.3s ease;
+}
+
+.payment-method:hover {
+    background-color: #e9ecef;
+    transform: translateY(-2px);
+}
+
+.payment-method i {
+    font-size: 1.5rem;
+    margin-right: 10px;
+    color: var(--primary-color);
+}
+
+.payment-method span {
+    font-weight: 500;
+}
+
+.bank-details {
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 10px;
+    border-left: 4px solid var(--primary-color);
+}
+
+/* ===== TARJETAS DE HABITACIONES ===== */
+.room-card {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    margin-bottom: 30px;
+    transition: all 0.3s ease;
+    background: white;
+}
+
+.room-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.room-image {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+}
+
+.room-content {
+    padding: 20px;
+}
+
+.price {
+    color: var(--primary-color);
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+/* ===== TARJETAS DE SERVICIOS ===== */
+.feature-card {
+    background-color: white;
+    border-radius: 10px;
+    padding: var(--card-padding);
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+    height: 100%;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.feature-icon {
+    font-size: 3rem;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+/* ===== TARJETAS DE TESTIMONIOS ===== */
+.testimonial-card {
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    padding: var(--card-padding);
+    margin: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.testimonial-text {
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.testimonial-author {
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+/* ===== DECORACIONES FLORALES ===== */
+.floral-decoration {
+    position: absolute;
+    z-index: 1;
+    opacity: 0.7;
+}
+
+.floral-left {
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 200px;
+}
+
+.floral-right {
+    right: 0;
+    top: 30%;
+    width: 180px;
+}
+
+/* ===== PIE DE PÁGINA ===== */
+.footer {
+    background-color: var(--dark-color);
+    color: white;
+    padding: 70px 0 30px;
+}
+
+.footer h5 {
+    color: var(--accent-color);
+    margin-bottom: 25px;
+}
+
+.footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer ul li {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.footer a {
+    color: #ddd;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover {
+    color: var(--accent-color);
+}
+
+/* Iconos de redes sociales */
+.social-icons a {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255,255,255,0.1);
+    border-radius: 50%;
+    text-align: center;
+    line-height: 40px;
+    margin-right: 10px;
+    transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+    background-color: var(--accent-color);
+    color: var(--dark-color);
+    transform: translateY(-3px);
+}
+
+.copyright {
+    text-align: center;
+    padding-top: 30px;
+    margin-top: 50px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+/* ===== MEDIA QUERIES PARA RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+    
+    .floral-decoration {
+        display: none;
+    }
+    
+    .hero-section {
+        padding: 100px 0 80px;
+    }
+    
+    .section-title {
+        margin-bottom: 30px;
+    }
+    
+    .gallery-carousel .carousel-item img {
+        height: 300px;
+    }
+    
+    .video-container iframe {
+        height: 300px;
+    }
+    
+    .payment-methods {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+    
+    .btn-primary-custom,
+    .btn-secondary-custom {
+        display: block;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    
+    .btn-primary-custom.me-3 {
+        margin-right: 0 !important;
+    }
+    
+    .gallery-carousel .carousel-item img {
+        height: 250px;
+    }
+    
+    .video-container iframe {
+        height: 250px;
+    }
+}
+/* Flechas del carrusel */
+.slick-prev,
+.slick-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 50%;
+    z-index: 10;
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: background-color 0.3s ease;
+}
+
+.slick-prev:hover,
+.slick-next:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.slick-prev {
+    left: 10px;
+}
+
+.slick-next {
+    right: 10px;
+}
+/* Agregar al CSS existente para mejorar la alineación */
+.services-section .row {
+    justify-content: center;
+}
+
+.feature-card {
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+.feature-icon {
+    flex-shrink: 0;
+}
+
+.feature-card h4 {
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    flex-grow: 1;
+}
+
+/* REGLA AGREGADA PARA FORZAR LA HORIZONTALIDAD DE LAS HABITACIONES */
+.accommodation-section .row {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+}
